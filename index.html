@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stalcraft X — Магазин игровых предметов</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: white;
+        }
+
+        header {
+            background: #111;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #444;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .item {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            transition: 0.3s;
+        }
+
+        .item:hover {
+            transform: translateY(-5px);
+            border-color: #666;
+        }
+
+        .item img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .item-title {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .item-price {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #ff7700;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #ffaa00;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid #333;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Магазин предметов — STALCRAFT X</h1>
+</header>
+
+<div class="container">
+
+    <h2>Топ товары</h2>
+
+    <div class="items">
+
+        <!-- Пример товара -->
+        <div class="item">
+            <img src="https://via.placeholder.com/300x200" alt="Gun">
+            <div class="item-title">Штурмовая винтовка «Гроза»</div>
+            <div class="item-price">Цена: 499 ₽</div>
+            <button>Купить</button>
+        </div>
+
+        <div class="item">
+            <img src="https://via.placeholder.com/300x200" alt="Armor">
+            <div class="item-title">Элитный бронежилет</div>
+            <div class="item-price">Цена: 299 ₽</div>
+            <button>Купить</button>
+        </div>
+
+        <div class="item">
+            <img src="https://via.placeholder.com/300x200" alt="Key">
+            <div class="item-title">Ключ к тайнику EX</div>
+            <div class="item-price">Цена: 149 ₽</div>
+            <button>Купить</button>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    STALCRAFT X © 2025. Неофициальный фан-магазин.
+</footer>
+
+</body>
+</html>
